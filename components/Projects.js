@@ -2,12 +2,12 @@ import { motion } from 'framer-motion';
 
 const projects = [
   {
-    title: 'NPM-Packager AI',
-    description: 'Create and deploy NPM packages with AI in minutes. Helps developers and businesses automate deployment workflows, saving hundreds of hours.',
+    title: 'AA-kurmawa-Automobiles',
+    description: 'A comprehensive digital automotive solution developed for AA Kurmawa Automobiles, combining a modern vehicle marketplace with a powerful management system. Enables customers to explore available vehicles while providing administrators with tools to manage inventory, oversee orders, and streamline dealership operations.',
     image: '/images/projects/project-1.jpg', 
-    tech: ['React', 'Next.js', 'Tailwind', 'Stripe'],
-    metric: 'Reduced manual deployment work by 80%',
-    link: '',
+    tech: ['React', 'TypeScript', 'Tailwind', 'Supabase', 'Framer Motion', 'Vercel'],
+    metric: 'End-to-end vehicle inventory and order management | Centralized business operations',
+    link: 'https://aa-kurmawa-automobiles.vercel.app/',
     codeLink: 'https://github.com/Yaseerdev', 
   },
     {
